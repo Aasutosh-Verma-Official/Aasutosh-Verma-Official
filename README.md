@@ -68,6 +68,15 @@ The benchmark figures above are taken from the benchmark outputs and README tabl
 
 ---
 
+## Featured Open-Source Hardware
+
+### Anviar Biowear Node v0.1
+A wearable sensor node for a shin or ankle strap, based on the Seeed XIAO ESP32-S3, designed to stream IMU, pressure-insole, EMG and temperature data wirelessly and sync multiple nodes over ESP-NOW.
+
+- KiCad 10 PCB design: design complete (SMD and THT versions), with ERC/DRC verification; design files to be released. Made by Aasutosh Verma, Anviar Technologies.
+
+---
+
 ## Hardware, PCB and Embedded Systems
 
 - **Custom PCB design in KiCad:** four custom boards, up to 4-layer motor and wireless control boards, including a four-layer water-pump controller and the P014 Wireless Dual Water-Tank Controller.
