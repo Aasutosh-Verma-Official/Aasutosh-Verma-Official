@@ -73,7 +73,7 @@ The benchmark figures above are taken from the benchmark outputs and README tabl
 ### Anviar Biowear Node v0.1
 A wearable sensor node for a shin or ankle strap, based on the Seeed XIAO ESP32-S3, designed to stream IMU, pressure-insole, EMG and temperature data wirelessly and sync multiple nodes over ESP-NOW.
 
-- KiCad 10 PCB design: design complete (SMD and THT versions), with ERC/DRC verification; design files to be released. Made by Aasutosh Verma, Anviar Technologies.
+- [anviar-biowear-node](https://github.com/Aasutosh-Verma-Official/anviar-biowear-node): KiCad 10 PCB design released as open-source hardware (Apache-2.0), with both the SMD and THT versions in one repository. Design complete; not yet fabricated. Made by Aasutosh Verma, Anviar Technologies.
 
 ---
 
